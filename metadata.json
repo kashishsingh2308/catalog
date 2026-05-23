@@ -1,0 +1,6 @@
+{
+  "name": "Modern Product Catalog",
+  "description": "A premium, modular e-commerce product catalog featuring responsive layout, client-side routing, category filtering, search, and a beautiful user interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
